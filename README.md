@@ -94,8 +94,8 @@ Early work, kept to show where I started.
 | [HTML5 accessibility](https://github.com/Alok23-dev/HTML5-Semantic-Structure-Accessibility) | Four-page template with semantic HTML and accessible forms |
 | [JavaScript DOM projects](https://github.com/Alok23-dev/JavaScript-DOM-Projects) | Five small browser exercises |
 | [Graphic design portfolio](https://github.com/Alok23-dev/Portfolio) | React site for my design work |
-| [Sweater shop](https://github.com/Alok23-dev/Project-3), [Apple-style store](https://github.com/Alok23-dev/Project-4), [hover cards](https://github.com/Alok23-dev/Project-5) | HTML and CSS pages |
-| [C++ basics](https://github.com/Alok23-dev/DSA) | First programs: conditions and loops |
+| [Sweater shop](https://github.com/Alok23-dev/sweater-shop-page), [Apple-style store](https://github.com/Alok23-dev/apple-style-store), [hover cards](https://github.com/Alok23-dev/hover-image-cards) | HTML and CSS pages |
+| [C++ basics](https://github.com/Alok23-dev/cpp-basics) | First programs: conditions and loops |
 
 ## Skills
 
