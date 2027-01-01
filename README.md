@@ -82,7 +82,7 @@ The code for these products is private. I am happy to walk through it in an inte
 
 ## College project
 
-**[MedNexus](https://github.com/Alok23-dev/MediNexux)** predicts risk for five diseases and explains each result with SHAP and LIME. It has FastAPI, trained ML models and separate React dashboards for patients and doctors. The code is public.
+**[MedNexus](https://github.com/Alok23-dev/MediNexux)** is a three-person team project that predicts risk for five diseases and explains each result with SHAP and LIME. It has FastAPI, trained ML models and separate React dashboards for patients and doctors. The code is public.
 
 ## Practice
 
